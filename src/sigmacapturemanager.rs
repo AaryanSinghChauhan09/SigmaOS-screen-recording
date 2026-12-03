@@ -1,6 +1,6 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 // SigmaOS - Capture Manager
-// Capture management inspired by Omarchy capture-* commands and Linux capture tools
+// Capture management SigmaOS-native component* commands and Linux capture tools
 
 extern crate alloc;
 

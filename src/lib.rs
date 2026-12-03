@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-screen-recording: screen recording component model.
 //!
 //! Real implementation: recordings, events, validation, deterministic storage.
