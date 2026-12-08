@@ -3,7 +3,7 @@ name = "SigmaOS-screen-recording"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS screen-recording component - desktop"
+description = "SigmaOS screen-recording component - backend dispatch"
 
 [lib]
 name = "screen_recording"
