@@ -4,7 +4,7 @@ screen recording
 
 ## Overview
 
-`SigmaOS-screen-recording` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-screen-recording` — screen recording. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
