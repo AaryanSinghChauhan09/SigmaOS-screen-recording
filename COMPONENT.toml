@@ -7,7 +7,7 @@ description = "screen recording"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-screen-recording"]
 depends_on = []
 
 [maturity]
