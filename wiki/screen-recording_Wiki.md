@@ -4,7 +4,7 @@ screen recording
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-screen-recording`
 - **Maturity:** Implemented
 - **Language:** rust
 
