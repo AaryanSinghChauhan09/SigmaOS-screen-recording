@@ -3,7 +3,7 @@ name = "SigmaOS-screen-recording"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "screen recording"
+description = "Screen capture/recording multicall CLI — dispatches to system backends (wf-recorder, ffmpeg, peek-class tools) found on PATH"
 upstream = []
 
 [contract]

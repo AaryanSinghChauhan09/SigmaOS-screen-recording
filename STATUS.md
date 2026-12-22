@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** screen recording
+- **Description:** Screen capture/recording multicall CLI — dispatches to system backends (wf-recorder, ffmpeg, peek-class tools) found on PATH
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-screen-recording` · Version `0.1.0` · Kind `desktop` · Category `Desktop`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -1,6 +1,6 @@
 # SigmaOS-screen-recording Component Wiki
 
-screen recording
+Screen capture/recording multicall CLI — dispatches to system backends (wf-recorder, ffmpeg, peek-class tools) found on PATH
 
 ## Component contract
 

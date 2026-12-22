@@ -1,6 +1,6 @@
 # SigmaOS-screen-recording
 
-- **Description:** screen recording
+- **Description:** Screen capture/recording multicall CLI — dispatches to system backends (wf-recorder, ffmpeg, peek-class tools) found on PATH
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~232 non-empty LOC
 - **Tests:** `tests/` present

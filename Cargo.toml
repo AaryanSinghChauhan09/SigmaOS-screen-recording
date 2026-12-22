@@ -3,7 +3,7 @@ name = "SigmaOS-screen-recording"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "screen recording"
+description = "Screen capture/recording multicall CLI — dispatches to system backends (wf-recorder, ffmpeg, peek-class tools) found on PATH"
 
 [lib]
 name = "screen_recording"
